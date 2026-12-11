@@ -9,7 +9,7 @@ Aplicación móvil nativa para Android que identifica obstáculos en tiempo real
 
 ---
 
-## Características Clave
+## Principales Características
 
 - 📵 **100% sin internet:** Corre directo en el teléfono (*Edge AI*), sin latencia de red, sin costos de servidores en la nube y con privacidad total.
 - ⚡ **Modelo cuantizado a INT8 (3.5 MB):** Comprimido desde YOLOv8 Nano FP32 (12.5 MB) a 8 bits, logrando **25 FPS fluidos** con menos memoria y menos calentamiento.
